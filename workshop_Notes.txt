@@ -1,0 +1,18 @@
+numpy stands for numerical pyhton.we can not do vectorise operations in the list, but we can do it in the numpy array
+arange is the function provided by the numpy 
+same as the range in the pyhton
+
+Q1) Create a random integer Numpy array of 100 elements whose values
+    are between 0 and 50 and filter for all the elements greater than 25?
+
+2 datatype of the pandas
+  series
+
+
+we have explicit control 
+
+full table is panda series
+
+
+DAY-02
+
